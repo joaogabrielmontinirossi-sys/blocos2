@@ -61,7 +61,7 @@ A lista completa está em [FUNCIONALIDADES.md](FUNCIONALIDADES.md).
 Funciona como no [Blocos](https://github.com/joaogabrielmontinirossi-sys/blocos) e na [Frondosa](https://github.com/joaogabrielmontinirossi-sys/frondosa):
 
 1. **Pasta do Google Drive para computador** (só no `.exe`): grava `blocos2-sync.json` em `Meu Drive\Blocos2` a cada alteração. Se o Google Drive para computador estiver instalado, já começa ligada; em **Ajustes** dá para desativar, trocar de conta ou escolher outra pasta.
-2. **Conta Google** (`.exe`, site e celular): o mesmo arquivo fica na área privada do aplicativo no seu Google Drive. Usa o mesmo "ID do cliente OAuth" dos outros aplicativos; para o `.exe`, acrescente a origem `http://localhost:47894`.
+2. **Conta Google** (`.exe`, site e celular): o mesmo arquivo fica na pasta “Pepsi Doidão Workspace” do seu Google Drive (antes ficava na área privada do aplicativo, que continua lá como cópia de segurança). Usa o mesmo "ID do cliente OAuth" dos outros aplicativos; para o `.exe`, acrescente a origem `http://localhost:47894`.
 
 Alterações feitas em dois aparelhos são mescladas por registro: vale a versão mais recente de cada caixa, coluna, bloco, etiqueta ou modelo, e as exclusões também são propagadas.
 
